@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Azkaa — Freelance Content & Tech Services</title>
+  <meta name="description" content="Azkaa — Content writer, technical writer, PPT creator, and beginner web/coding freelancer." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa7b2;--accent:#3b82f6}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:linear-gradient(180deg,#071024 0%,#0b1220 100%);color:#e6eef6;line-height:1.5}
+    .container{max-width:1000px;margin:32px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700}
+    h1{margin:0;font-size:22px}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:20px;margin-top:28px}
+    .card{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .service{padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03)}
+    .muted{color:var(--muted);font-size:14px}
+    .cta{display:inline-block;background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none}
+    .small{font-size:13px}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+    .links a{display:inline-block;margin-right:10px;color:var(--accent);text-decoration:none}
+    form input,form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit;margin-top:8px}
+    form button{margin-top:10px;padding:10px 14px;border-radius:8px;border:none;background:var(--accent);color:white}
+    @media(max-width:880px){.hero{grid-template-columns:1fr}.services{grid-template-columns:repeat(2,1fr)}.portfolio-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">A</div>
+        <div>
+          <h1>Azkaa — Freelance Content & Tech</h1>
+          <div class="muted">AI-assisted content, technical writing, PPTs, & basic coding</div>
+        </div>
+      </div>
+      <nav class="muted">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="card">
+          <h2 style="margin-top:0">Hello — I’m Azkaa 👋</h2>
+          <p class="lead">A Computer Science student and freelance creator who builds clear, helpful content and simple code solutions. I use AI tools + manual editing to deliver quality work fast.</p>
+
+          <div class="services" id="services">
+            <div class="service">
+              <strong>Content Writing</strong>
+              <div class="muted small">SEO blogs, articles, product descriptions, and rewrites.</div>
+            </div>
+            <div class="service">
+              <strong>Technical Writing</strong>
+              <div class="muted small">ML/AI explanations, IoT, Computer Networks, compiler topics.</div>
+            </div>
+            <div class="service">
+              <strong>PPT & Docs</strong>
+              <div class="muted small">Professional project PPTs, reports, and documentation.</div>
+            </div>
+            <div class="service">
+              <strong>Scripts & YouTube</strong>
+              <div class="muted small">Short & long scripts for educational videos.</div>
+            </div>
+            <div class="service">
+              <strong>Basic Coding</strong>
+              <div class="muted small">C, C++, Python scripts, HTML/CSS fixes.</div>
+            </div>
+            <div class="service">
+              <strong>AI Assistance</strong>
+              <div class="muted small">Prompt crafting, AI‑editing, summarization.</div>
+            </div>
+          </div>
+
+          <p style="margin-top:14px" class="small">Starting prices: <strong>₹150</strong> for small tasks. Fast delivery and revisions available.</p>
+          <p style="margin:12px 0"><a class="cta" href="#contact">Contact Me</a></p>
+
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3 style="margin:0">How I work</h3>
+          <ol class="muted small" style="padding-left:18px">
+            <li>Discuss the requirement (via message/email)</li>
+            <li>I draft using AI + edit manually</li>
+            <li>I deliver file (Word/PDF/PPT/Code)</li>
+            <li>Free small revision until satisfied</li>
+          </ol>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3 style="margin-top:0">Quick Contact</h3>
+        <div class="muted">Email</div>
+        <div style="margin:6px 0"><a class="links" href="mailto:your-email@example.com">azkaamulla11@gmail.com</a></div>
+
+        
+
+        <div style="margin-top:14px">
+          <h4 style="margin:0">Services Hotline</h4>
+          <div class="muted">UPI / Bank details can be shared after project confirmation</div>
+        </div>
+
+        <div style="margin-top:12px">
+          <a class="cta" href="#contact">Hire Me</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="portfolio" style="margin-top:22px">
+      <h2>Portfolio (Examples)</h2>
+      <div class="portfolio-grid">
+        <div class="card">
+          <strong>SEO Blog on "Introduction to IoT"</strong>
+          <div class="muted small">500–800 words, includes keywords and simple examples.</div>
+        </div>
+        <div class="card">
+          <strong>Project PPT — "AI CCTV for Safety"</strong>
+          <div class="muted small">10–12 slides: problem, architecture, model, results, conclusion.</div>
+        </div>
+        <div class="card">
+          <strong>Python Script — Data Cleaner</strong>
+          <div class="muted small">Small script to clean CSV and remove nulls.</div>
+        </div>
+        <div class="card">
+          <strong>YouTube Script — "VC Dimension Explained"</strong>
+          <div class="muted small">Simple, friendly explanation for students.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <h2>Contact & Order</h2>
+      <div class="card">
+        <form id="contactForm" onsubmit="return submitForm(event)">
+          <label class="muted">Your name</label>
+          <input id="name" required placeholder="Your name" />
+          <label class="muted">Your email or UPI</label>
+          <input id="email" required placeholder="you@example.com or UPI" />
+          <label class="muted">Project details</label>
+          <textarea id="message" rows="6" required placeholder="Brief description of your task..."></textarea>
+          <button type="submit">Send message</button>
+          <div id="result" class="muted small" style="margin-top:8px"></div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div>Made by Azkaa — Freelance Content & Tech • Start price ₹150 • Available on Fiverr & Truelancer</div>
+    </footer>
+  </div>
+
+  <script>
+    function submitForm(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const message=document.getElementById('message').value.trim();
+      if(!name||!email||!message){document.getElementById('result').textContent='Please fill all fields.';return false}
+      // For now, we will create a mailto link so user can click to send from their email client
+      const subject=encodeURIComponent('New order from website: '+name);
+      const body=encodeURIComponent('Name: '+name+'\nContact: '+email+'\n\nDetails:\n'+message);
+      const mailto='mailto:your-email@example.com?subject='+subject+'&body='+body;
+      document.getElementById('result').innerHTML='Ready to send — <a href="'+mailto+'" style="color:var(--accent)">Click here to open your email app and send</a>';
+      return false;
+    }
+  </script>
+</body>
+</html>
